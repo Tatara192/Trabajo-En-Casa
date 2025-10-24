@@ -1,2 +1,9 @@
-Ejemplo
-Ejemplo
+Comandos par git
+
+1. git status = obtiene informacion sobre el archivo
+
+2. git add (new file:Ejercicios/HolaMundo.java)= agrega el archivo al area de stage.
+
+3. git commit -m "Agrega jercicios/HolaMundo.java" = guarda los cambios en el repositorio local con un mensaje descriptivo.
+
+4. git push origin main = sube los cambios del repositorio local al repositorio remoto en la rama main.
